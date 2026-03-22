@@ -1,0 +1,93 @@
+/* Main layout */
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2vh;
+}
+
+img {
+    border: 0.6vw solid aqua;
+    padding: 0.5vw;
+    border-radius: 50%;
+    width: 20vw;
+    max-width: 300px;
+    height: auto;
+    transition: width 0.3s ease;
+}
+
+/* Buttons container */
+.body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3vh;
+    flex-wrap: wrap;
+    gap: 2vw;
+}
+
+button {
+    cursor: pointer;
+    width: 5vw;
+    height: 5vw;
+    min-width: 60px;
+    min-height: 60px;
+    font-size: 1.2rem;
+    font-weight: 550;
+    border: none;
+    background-color: silver;
+    border-radius: 50%;
+    transition: 0.1s;
+    box-shadow: 0px 2px 12px black;
+    flex-shrink: 0;
+}
+
+button:active {
+    box-shadow: 0px 4px 12px black;
+    transform: scale(0.95);
+}
+
+/* OFF button (first one) */
+.body button:nth-child(1) {
+    background-color: rgb(255, 0, 0);
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    img {
+        width: 35vw;
+        max-width: 250px;
+    }
+
+    button {
+        font-size: 1rem;
+        width: 12vw;
+        height: 12vw;
+    }
+}
+
+@media (max-width: 550px) {
+    img {
+        width: 40vw;
+        max-width: 200px;
+    }
+
+    button {
+        font-size: 0.9rem;
+        width: 14vw;
+        height: 14vw;
+    }
+}
+
+@media (max-width: 425px) {
+    img {
+        width: 45vw;
+        max-width: 150px;
+    }
+
+    button {
+        font-size: 0.8rem;
+        width: 16vw;
+        height: 16vw;
+    }
+}

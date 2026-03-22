@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Portfolio</title>
+        <link rel="stylesheet" href="stylessheet.css">
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+        <link rel="icon" type="image/x-icon" href="./images/portfolio.png">
+    </head>
+    <body>
+        <!--  HEADER  -->
+        <header class="header">
+            <a href="#" class="logo">Portfolio</a>
+
+            <i class='bx bx-menu' id="menu-icon"></i>
+
+            <nav class="navbar">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <!--  HOME  -->
+        <section class="home" id="home">
+            <div class="home-content">
+                <h3>Hello, It's Me</h3>
+                <h1>Muhammad Bin Saqlain</h1>
+                <h3>And I'm a <span class="multiple-text"></span></h3>
+                <p>I craft sleek, user-friendly interfaces with clean code and modern design. Skilled in React, JavaScript, and UI frameworks, I blend aesthetics with 
+                    functionality to create seamless digital experiences.</p>
+                <div class="social-media">
+                    <a href="https://www.facebook.com/shegan.rafiq/" target="_blank"><i class='bx bxl-facebook'></i></a>
+                    <a href="https://twitter.com/MuhammadBinSaq6" target="_blank"><i class='bx bxl-twitter'></i></a>
+                    <a href="https://www.instagram.com/muhammad.__.sqln/" target="_blank"><i class='bx bxl-instagram-alt'></i></a>
+                </div>    
+                <a href="./Curriculum vitae.pdf" target="_blank" download="Curriculum vitae" class="btn">Download CV</a>
+            </div>
+
+            <div class="home-img">
+                <img src="./images/home.jpeg" alt="">
+            </div>
+        </section>
+
+        <!--  ABOUT  -->
+        <section class="about" id="about">
+            <div class="about-content">
+                <h2 class="heading">About <span>Me</span></h2>
+                <h3>Frontend Developer & UI Designer</h3>
+                <p>I’m a Frontend Developer & UI Designer passionate about creating intuitive and visually stunning digital experiences. With expertise in React, JavaScript, 
+                    and modern UI frameworks, I focus on building responsive, high-performance interfaces that blend creativity with functionality. From wireframing to deployment,
+                    I ensure every detail enhances usability and engagement.</p>
+            </div>
+        </section>
+
+        <!--  SERVICES  -->
+        <section class="services" id="services">
+            <h2 class="heading">Our <span>Services</span></h2>
+
+            <div class="services-container">
+                <div class="services-box">
+                    <i class='bx bx-code-alt' ></i>
+                    <h3>Backend Developer</h3>
+                    <p>I build and maintain backend services using Node.js, with a focus on RESTful APIs, 
+                        database integration, and scalable server-side logic to power modern web apps.</p>
+                </div>
+
+                <div class="services-box">
+                    <i class='bx bx-paint' ></i>
+                    <h3>Web App Developer</h3>
+                    <p> I develop full-featured web applications using React, Next.js, and TypeScript, prioritizing 
+                        clean code, performance, and developer-friendly architecture.</p>
+                </div>
+
+                <div class="services-box">
+                    <i class='bx bx-bar-chart-alt' ></i>
+                    <h3>Mobile App Developer</h3>
+                    <p>I build cross-platform mobile apps with React Native, combining native performance and smooth 
+                        user experiences on both Android and iOS.</p>
+                </div>
+            </div>
+        </section>
+
+        <!--  PROJECT  -->
+        <section class="project" id="project">
+            <h2 class="heading">Latest <span>Project</span></h2>
+
+            <div class="project-container">
+                <div class="portfolio-box">
+                    <img src="./images/portfolio1.jpg" alt="">
+                    <div class="portfolio-layer">
+                        <h4>Animated radial octagon menu</h4>
+                        <p>Animated Radial Octagon Menu using Javascript</p>
+                        <a href="./Animated radial octagon menu/index.html" target="_blank"><i class='bx bx-link-external' ></i></a>
+                    </div>
+                </div>
+
+
+                <div class="portfolio-box">
+                    <img src="./images/portfolio3.jpg" alt="">
+                    <div class="portfolio-layer">
+                        <h4>FAN</h4>
+                        <p>Interactive Fan Animation using JavaScript</p>
+                        <a href="./FAN/index.html" target="_blank"><i class='bx bx-link-external' ></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  CONTACT  -->
+        <section class="contact" id="contact">
+            <h2 class="heading">Contact <span>Me!</span></h2>
+
+            <form action="#">
+                <div class="input-box">
+                    <input type="text" placeholder="Full Name">
+                    <input type="email" placeholder="Email Address">
+                </div>
+                <div class="input-box">
+                    <input type="number" placeholder="Mobile Number">
+                    <input type="text" placeholder="Email Subject">
+                </div>
+                <textarea name="" id="" cols="30" rows="7" placeholder="Your Message"></textarea>
+                <input type="submit" value="Send Message" class="btn">
+            </form>
+
+        </section>
+
+        <!--  FOOTER  -->
+        <footer class="footer">
+            <div class="footer-text">
+                <p>Copyright &copy; 2024 by Muhammad | All Rights Reserved.</p>
+            </div>
+
+            <div class="footer-iconTop">
+                <a href="#home"><i class='bx bx-chevrons-up'></i></a>
+            </div>
+        </footer>
+
+        <!--  SCROLL REVEAL  -->
+        <script src="https://unpkg.com/scrollreveal"></script>
+
+        <!--  TYPED JS  -->
+        <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+        <!--  CUSTOM JS  -->
+        <script src="script.js"></script>
+    </body>
+</html>
